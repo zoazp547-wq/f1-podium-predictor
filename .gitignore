@@ -1,0 +1,27 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# FastF1 cache (великі файли з даними)
+cache/
+f1_cache/
+
+# OS files
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Secrets (важливо!)
+*.env
+.env
